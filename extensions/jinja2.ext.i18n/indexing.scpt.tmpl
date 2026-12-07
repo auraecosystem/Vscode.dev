@@ -1,0 +1,10 @@
+{{ gettext("Hello, World!") }}
+{{ gettext("Hello, %(name)s!")|format(name=name) }}
+{{ ngettext(
+       "%(num)d apple", "%(num)d apples", apples|count
+   )|format(num=apples|count) }}
+{{ pgettext("greeting", "Hello, World!") }}
+{{ npgettext(
+       "fruit", "%(num)d apple", "%(num)d apples", apples|count
+   )|format(num=apples|count) }}
+   
